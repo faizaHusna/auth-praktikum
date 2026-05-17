@@ -2,11 +2,12 @@
   "expo": {
     "name": "auth-praktikum",
     "slug": "auth-praktikum",
+    "owner": "faiza01050",
+    "scheme": "authpraktikum",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -16,14 +17,23 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.faiza.authpraktikum",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "86ae6b38-cf34-4acf-b1ea-0a5758582c88"
+      }
     }
   }
 }
